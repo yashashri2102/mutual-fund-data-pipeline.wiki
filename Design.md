@@ -1,5 +1,11 @@
 # Data Ingestion Pipeline:
 
+**Data Analysis:**
+
+Since a large amount of data is generated every day with some values changed.
+It will be good if we store similar data together as the big query uses columnar storage and also uses compression over it.
+This way it will be a database put performant strategy.
+
 Inserting data to bigquery, using a dataflow job.
 This job will take 2 inputs 
 1. Dataset name
